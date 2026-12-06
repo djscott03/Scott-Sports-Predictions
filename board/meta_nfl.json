@@ -1,11 +1,11 @@
 {
  "league": "nfl",
- "fetched_at": 1796509913.778008,
- "fetched_iso": "2026-12-05T22:31:53.778008+00:00",
- "remaining": 482,
+ "fetched_at": 1796590788.508995,
+ "fetched_iso": "2026-12-06T20:59:48.508995+00:00",
+ "remaining": 479,
  "cost": 3,
- "n_events": 27,
+ "n_events": 13,
  "n_books": 8,
  "books": "core",
- "rows": 932
+ "rows": 480
 }
