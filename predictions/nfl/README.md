@@ -19,10 +19,11 @@ Each week is frozen at publish time (see `published_utc` in the CSV) and graded 
 | 2026 | 13 | 14 | 14 | 2 | 0 | 2 | 0 | -2 |  |  |  |  |  | 9.84 | 9.32 |
 | 2026 | 14 | 15 | 15 | 1 | 1 | 0 | 0 | 0.97 |  |  |  |  |  | 10.28 | 10.43 |
 | 2026 | 15 | 16 | 16 | 1 | 0 | 1 | 0 | -1 |  |  |  |  |  | 8.38 | 8.59 |
-| 2026 | 16 | 16 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2026 | 16 | 16 | 16 | 1 | 0 | 1 | 0 | -1 | 1 | 0 | 1 | 0 | -1 | 8.15 | 7.91 |
+| 2026 | 17 | 16 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |
 
-**Season to date — spreads:** 6-6-0, -0.54 u
-**Season to date — totals:** 2-0-0, +1.82 u
+**Season to date — spreads:** 6-7-0, -1.54 u
+**Season to date — totals:** 2-1-0, +0.82 u
 
 ## Weeks
 - [2026_w01](2026_w01.md)
@@ -41,3 +42,4 @@ Each week is frozen at publish time (see `published_utc` in the CSV) and graded 
 - [2026_w14](2026_w14.md)
 - [2026_w15](2026_w15.md)
 - [2026_w16](2026_w16.md)
+- [2026_w17](2026_w17.md)
